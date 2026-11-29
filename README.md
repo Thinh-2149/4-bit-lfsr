@@ -1,6 +1,6 @@
-# 4-Bit Maximal-Length LFSR in SystemVerilog
+# 4-Bit Maximal-Length LFSR
 
-[Open the interactive lab](https://thinh-2149.github.io/systemverilog-lfsr-4bit/)
+[Open the interactive lab](https://thinh-2149.github.io/4-bit-lfsr/)
 
 Reset seeds the register to 1. load takes precedence over enable. Seed zero is allowed and stays at zero; nonzero seeds traverse the same 15-state cycle.
 
@@ -44,4 +44,4 @@ yosys -p 'read_verilog -sv rtl.sv; synth -top circuit; check -assert; stat'
 node build.cjs
 ```
 
-Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/systemverilog-lfsr-4bit/actions/runs/46258956735).
+Open `dist/index.html` to see the lab with recorded samples. For the standalone model, open `lab.html` directly. The `verification` artifact includes `trace.vcd`, `trace.tsv`, `vectors.hex`, and `synthesis.txt`. [View the verification run](https://github.com/Thinh-2149/4-bit-lfsr/actions/runs/46258956735).
